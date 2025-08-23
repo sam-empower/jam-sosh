@@ -1,0 +1,135 @@
+/* Countdown Animation Styles */
+:root {
+  --wipe-duration: 0.8s;
+  --number-display-duration: 0.5s;
+  --image-reveal-duration: 0.8s;
+}
+
+/* Base styles for countdown containers */
+.countdown-container {
+  position: relative;
+  overflow: hidden;
+  /* Keep the container visible to maintain layout */
+}
+
+/* Initially hide the background gradients */
+.countdown-container.countdown-first,
+.countdown-container.countdown-second,
+.countdown-container.countdown-third {
+  background: transparent !important;
+}
+
+/* Show backgrounds when animation starts */
+.countdown-container.animate-wipe-down,
+.countdown-container.animate-wipe-up {
+  background: inherit !important;
+}
+
+.countdown-container.countdown-first.animate-wipe-down {
+  background: radial-gradient(ellipse at center, #312e81 0%, #374151 100%) !important;
+}
+
+.countdown-container.countdown-second.animate-wipe-up {
+  background: radial-gradient(ellipse at center, #9a3412 0%, #ea580c 100%) !important;
+}
+
+.countdown-container.countdown-third.animate-wipe-down {
+  background: radial-gradient(ellipse at center, #115e59 0%, #0d9488 100%) !important;
+}
+
+/* Number styles */
+.countdown-number {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10rem;
+  font-weight: bold;
+  color: white;
+  opacity: 0;
+  z-index: 20; /* Higher than images */
+  text-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+  background-color: rgba(0, 0, 0, 0.3);
+  pointer-events: none; /* Allow clicks to pass through */
+}
+
+/* Image container */
+.countdown-image-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  z-index: 5;
+  opacity: 0;
+  clip-path: inset(100% 0 0 0);
+}
+
+/* Wipe animations */
+@keyframes wipeDown {
+  0% { clip-path: inset(0 0 100% 0); }
+  100% { clip-path: inset(0 0 0 0); }
+}
+
+@keyframes wipeUp {
+  0% { clip-path: inset(100% 0 0 0); }
+  100% { clip-path: inset(0 0 0 0); }
+}
+
+@keyframes wipeDownReverse {
+  0% { clip-path: inset(0 0 0 0); }
+  100% { clip-path: inset(100% 0 0 0); }
+}
+
+@keyframes wipeUpReverse {
+  0% { clip-path: inset(0 0 0 0); }
+  100% { clip-path: inset(0 0 100% 0); }
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@keyframes fadeOut {
+  0% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+/* Animation classes that will be applied via JavaScript */
+.animate-wipe-down {
+  animation: wipeDown var(--wipe-duration) forwards;
+}
+
+.animate-wipe-up {
+  animation: wipeUp var(--wipe-duration) forwards;
+}
+
+.animate-wipe-down-reverse {
+  animation: wipeDownReverse var(--wipe-duration) forwards;
+}
+
+.animate-wipe-up-reverse {
+  animation: wipeUpReverse var(--wipe-duration) forwards;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.5s forwards;
+}
+
+.animate-fade-out {
+  animation: fadeOut 0.5s forwards;
+}
+
+/* Media query for reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .countdown-container,
+  .countdown-number,
+  .countdown-image-container {
+    transition: none !important;
+    animation-duration: 0.001ms !important;
+    animation-delay: 0.001ms !important;
+  }
+}

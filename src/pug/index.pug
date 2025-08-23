@@ -8,8 +8,10 @@ html(lang="en")
         link(href="https://api.fontshare.com/v2/css?f[]=clash-display@200,400,700,500,600,300&display=swap", rel="stylesheet")
         link(rel="stylesheet", href="css/tailwind/tailwind.min.css")
         link(rel="stylesheet", href="css/main.css")
+        link(rel="stylesheet", href="css/star-animations.css")
         link(rel="icon", type="image/png", sizes="32x32", href="shuffle-for-tailwind.png")
         script(src="https://cdn.jsdelivr.net/npm/alpinejs@3.13.3/dist/cdn.min.js", defer="defer")
+        script(src="js/star-animations.js", defer="defer")
     body(class="antialiased bg-body text-body font-body")
         div(class="")
             section(data-from-ai="true", x-data="{ mobileNavOpen: false }", class="relative pb-8 bg-body overflow-hidden")
@@ -191,11 +193,44 @@ html(lang="en")
                                 p(class="max-w-md text-lg text-gray-900 tracking-tight mb-16") Josh Hopkins + Sam Ruedinger
                                 div(class="flex items-center flex-row")
                                     a(class="inline-block h-16 xs:h-12 mr-3", href="#")
+
                                         img(class="block h-full object-contain", src="casper-assets/download/button1.png", alt="")
                                     |                   
                                     a(class="inline-block h-16 xs:h-12", href="#")
                                         img(class="block h-full object-contain", src="casper-assets/download/button2.png", alt="")
                         img(class="md:hidden absolute bottom-0 left-1/2 -mb-20 transform -translate-x-1/2 block max-w-xs", src="casper-assets/download/phone.png", alt="")
+            
+            //- Masonry Photo Wall Component
+            section(class="relative w-full overflow-hidden")
+                div(class="masonry-container relative w-full h-[600px] overflow-hidden")
+                    //- First Column
+                    div(class="masonry-column absolute left-0 w-1/4 h-full px-1 hidden sm:block")
+                        div(class="masonry-item w-full h-[250px] mb-2 overflow-hidden rounded-lg")
+                            img(class="w-full h-full object-cover transition-transform duration-500 hover:scale-110", src="images/572FC79D-1AF5-4575-B1C5-C477E8DF9E4A-1-105-c-jpeg-1755875317890.webp", alt="Photo 1")
+                        div(class="masonry-item w-full h-[350px] overflow-hidden rounded-lg")
+                            img(class="w-full h-full object-cover transition-transform duration-500 hover:scale-110", src="images/736B0441-9BAB-4403-AF7E-3FEE4ACECF3E-1-105-c-jpeg-1755876170732.webp", alt="Photo 2")
+                    
+                    //- Second Column
+                    div(class="masonry-column absolute left-1/4 w-1/4 h-full px-1 hidden md:block")
+                        div(class="masonry-item w-full h-[400px] mb-2 overflow-hidden rounded-lg")
+                            img(class="w-full h-full object-cover transition-transform duration-500 hover:scale-110", src="images/75CB399F-473B-4E33-AA4D-6B6A8F97D850-1-105-c-jpeg-1755876323696.webp", alt="Photo 3")
+                        div(class="masonry-item w-full h-[200px] overflow-hidden rounded-lg")
+                            img(class="w-full h-full object-cover transition-transform duration-500 hover:scale-110", src="images/572FC79D-1AF5-4575-B1C5-C477E8DF9E4A-1-105-c-jpeg-1755875317890.webp", alt="Photo 4")
+                    
+                    //- Third Column
+                    div(class="masonry-column absolute left-1/2 w-1/4 h-full px-1")
+                        div(class="masonry-item w-full h-[300px] mb-2 overflow-hidden rounded-lg")
+                            img(class="w-full h-full object-cover transition-transform duration-500 hover:scale-110", src="images/736B0441-9BAB-4403-AF7E-3FEE4ACECF3E-1-105-c-jpeg-1755876170732.webp", alt="Photo 5")
+                        div(class="masonry-item w-full h-[300px] overflow-hidden rounded-lg")
+                            img(class="w-full h-full object-cover transition-transform duration-500 hover:scale-110", src="images/75CB399F-473B-4E33-AA4D-6B6A8F97D850-1-105-c-jpeg-1755876323696.webp", alt="Photo 6")
+                    
+                    //- Fourth Column
+                    div(class="masonry-column absolute left-3/4 w-1/4 h-full px-1 hidden lg:block")
+                        div(class="masonry-item w-full h-[350px] mb-2 overflow-hidden rounded-lg")
+                            img(class="w-full h-full object-cover transition-transform duration-500 hover:scale-110", src="images/572FC79D-1AF5-4575-B1C5-C477E8DF9E4A-1-105-c-jpeg-1755875317890.webp", alt="Photo 7")
+                        div(class="masonry-item w-full h-[250px] overflow-hidden rounded-lg")
+                            img(class="w-full h-full object-cover transition-transform duration-500 hover:scale-110", src="images/736B0441-9BAB-4403-AF7E-3FEE4ACECF3E-1-105-c-jpeg-1755876170732.webp", alt="Photo 8")
+            
             section(class="py-16 bg-gray-50")
                 div(class="container mx-auto px-4")
                     div(class="max-w-4xl mx-auto")
