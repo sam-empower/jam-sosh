@@ -1,0 +1,54 @@
+.headline,
+.logo-text {
+  font-family: Neonderthaw,handwriting;
+  font-weight: 400
+}
+.headline {
+  color: #9de6f8
+}
+.airplane-window {
+  border-radius: 100px;
+  border-color: #fff;
+  border-width: 22px;
+  opacity: .5
+}
+.color-bg {
+  border-color: #df4d4d
+}
+.bg-radial {
+  border-radius: 8rem;
+  position: inherit
+}
+.hero-image {
+  position: relative;
+  display: block;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  height: 100%;
+  width: 100%
+}
+.bg-body {
+  background-image: url("../images/SVG-Pattern-Generator-1.svg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding-bottom: 3rem;
+  border-radius: 2rem;
+  background-color: #fbfefe
+}
+.logo-text {
+  font-size: 48px;
+  color: #fff;
+  text-align: left
+}
+.hero-position {
+  margin-top: -3rem
+}
+.component-feature {
+  background-position-y: null;
+  margin-top: -25px;
+  Z-Index: -20
+}
+.animate-spinStar {
+  background-color: #1d2579
+}
+
