@@ -1,0 +1,29 @@
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes spinOnScroll {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.star-large {
+  animation: spin 3s ease-in-out;
+}
+
+.star-small {
+  animation: spin 4s ease-in-out;
+}
+
+.scroll-animate {
+  transition: transform 0.5s ease-out;
+}

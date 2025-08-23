@@ -26,8 +26,10 @@ html(lang="en")
                                     svg(id="svg_f907a38f7b97260053dc5c9deea985fc", width="32", height="32", viewbox="0 0 32 32", fill="none", xmlns="http://www.w3.org/2000/svg")
                 img(class="absolute top-0 right-0", src="casper-assets/headers/circle-double-element-dark.svg", alt="")
                 div(class="relative py-10 hero-position")
-                    img(class="hidden sm:block absolute bottom-0 right-0 xl:mr-20 md:mb-10 animate-spinStar", src="casper-assets/headers/blink.png", alt="")
-                    img(class="hidden sm:block absolute top-0 left-0 md:ml-16 mt-4 animate-spinStar", src="casper-assets/headers/blink-sm.png", alt="")
+                    div(class="hidden sm:block absolute bottom-0 right-0 xl:mr-20 md:mb-10 star-large scroll-animate")
+                        img(src="casper-assets/headers/blink.png", alt="Star", class="star-image")
+                    div(class="hidden sm:block absolute top-0 left-0 md:ml-16 mt-4 star-small scroll-animate")
+                        img(src="casper-assets/headers/blink-sm.png", alt="Star", class="star-image")
                     div(class="container mx-auto px-4")
                         div(class="text-center")
                             h1(class="font-heading text-6xl md:text-8xl xl:text-9xl font-semibold text-white tracking-tight")
@@ -82,45 +84,49 @@ html(lang="en")
                         div(class="relative px-8 py-20 rounded-5xl overflow-hidden")
                             img(class="absolute top-0 left-0 w-full h-full object-cover", src="casper-assets/cta/bg-gradient-banner.png", alt="")
                             div(class="relative max-w-5xl mx-auto text-center")
-                                h3(class="font-heading text-2xl lg:text-4xl text-black font-medium leading-tight mb-8") Ready to collaborate?
-                                h2(class="font-heading text-4xl xs:text-5xl lg:text-6xl text-black font-medium tracking-tight mb-8") Sign up & transform your customer interactions
+                                h3(class="font-heading text-2xl lg:text-4xl text-black font-medium leading-tight mb-8") Ready to celebrate?
+                                h2(class="font-heading text-4xl xs:text-5xl lg:text-6xl text-black font-medium tracking-tight mb-8") Join us for our special day
                                 a(class="group inline-flex w-full sm:w-auto h-14 mb-8 px-7 items-center justify-center text-base font-medium text-black hover:text-violet-800 bg-violet-500 hover:bg-white transition duration-200 rounded-full", href="#")
-                                    span(class="mr-2") START FREE TRIAL
+                                    span(class="mr-2") START RSVP
                                     svg(width="24", height="24", viewbox="0 0 24 24", fill="none", xmlns="http://www.w3.org/2000/svg")
                                         path(d="M17.9199 6.62C17.8185 6.37565 17.6243 6.18147 17.3799 6.08C17.2597 6.02876 17.1306 6.00158 16.9999 6H6.99994C6.73472 6 6.48037 6.10536 6.29283 6.29289C6.1053 6.48043 5.99994 6.73478 5.99994 7C5.99994 7.26522 6.1053 7.51957 6.29283 7.70711C6.48037 7.89464 6.73472 8 6.99994 8H14.5899L6.28994 16.29C6.19621 16.383 6.12182 16.4936 6.07105 16.6154C6.02028 16.7373 5.99414 16.868 5.99414 17C5.99414 17.132 6.02028 17.2627 6.07105 17.3846C6.12182 17.5064 6.19621 17.617 6.28994 17.71C6.3829 17.8037 6.4935 17.8781 6.61536 17.9289C6.73722 17.9797 6.86793 18.0058 6.99994 18.0058C7.13195 18.0058 7.26266 17.9797 7.38452 17.9289C7.50638 17.8781 7.61698 17.8037 7.70994 17.71L15.9999 9.41V17C15.9999 17.2652 16.1053 17.5196 16.2928 17.7071C16.4804 17.8946 16.7347 18 16.9999 18C17.2652 18 17.5195 17.8946 17.707 17.7071C17.8946 17.5196 17.9999 17.2652 17.9999 17V7C17.9984 6.86932 17.9712 6.74022 17.9199 6.62Z", fill="currentColor")
-                                p(class="text-base text-black tracking-tight")
-                                    span Join
-                                    |                   
-                                    span(class="font-medium") 50,000+
-                                    |                   
-                                    span other creators across our communities.
+                                div(class="mt-12")
+                                    div(class="grid md:grid-cols-3 gap-6")
+                                        | 
+                                        div(class="bg-gray-800 rounded-xl p-8 text-center")
+                                            div(class="w-16 h-16 bg-orange-400 rounded-full flex items-center justify-center mx-auto mb-6")
+                                                svg(class="w-8 h-8", width="32", height="32", viewBox="0 0 1200 1200", xmlns="http://www.w3.org/2000/svg")
+                                                    path(d="m856.17 4.6875c-113.2 0-199.22 32.812-256.17 97.734-56.953-64.922-142.97-97.734-256.17-97.734-187.03 0-339.14 163.12-339.14 363.28 0 303.52 549.84 798.05 573.28 818.91 13.125 11.25 31.641 11.016 44.297-0.23438 23.438-21.094 573.05-523.12 573.05-818.67 0-200.16-152.11-363.28-339.14-363.28zm-256.41 1112.6c-102.89-95.859-528.98-506.95-528.98-749.3 0-163.83 122.58-297.19 273.05-297.19 110.62 0 185.16 34.219 227.81 104.53 14.297 22.031 44.531 21.328 56.484 0 42.656-70.312 117.19-104.53 227.81-104.53 150.7 0 273.05 133.36 273.05 297.19 0.23438 235.55-426.33 652.27-529.22 749.3z", fill="#fff")
+                                                    path(d="m752.34 581.48-97.734-3.2812 98.438-180c8.6719-15.938 2.8125-36.094-13.125-45-15.938-8.6719-36.094-2.8125-44.766 13.125l-124.22 227.11c-11.484 20.625 1.1719 46.641 27.891 48.984l151.17 5.1562h1.1719c17.812 0 32.344-14.062 33.047-31.875 0.70312-18.281-13.594-33.516-31.875-34.219z", fill="#fff")
+                                                    path(d="m305.16 566.95h-57.188c-18.281 0-33.047 14.766-33.047 33.047s14.766 33.047 33.047 33.047h57.188c18.281 0 33.047-14.766 33.047-33.047s-14.766-33.047-33.047-33.047z", fill="#fff")
+                                                    path(d="m952.03 566.95h-57.188c-18.281 0-33.047 14.766-33.047 33.047s14.766 33.047 33.047 33.047h57.188c18.281 0 33.047-14.766 33.047-33.047s-14.766-33.047-33.047-33.047z", fill="#fff")
+                                                    path(d="m600 338.44c18.281 0 33.047-14.766 33.047-33.047v-57.188c0-18.281-14.766-33.047-33.047-33.047s-33.047 14.766-33.047 33.047v57.188c0 18.047 14.766 33.047 33.047 33.047z", fill="#fff")
+                                                    path(d="m600 861.8c-18.281 0-33.047 14.766-33.047 33.047v57.188c0 18.281 14.766 33.047 33.047 33.047s33.047-14.766 33.047-33.047v-57.188c0-18.281-14.766-33.047-33.047-33.047z", fill="#fff")
+                                            h4(class="font-heading text-4xl text-white font-semibold leading-none mb-6") Ceremony & Reception
+                                            p(class="text-gray-400 text-base mb-8 leading-relaxed") An intimate celebration at the top of Minneapolis
+                                            div(class="inline-block bg-teal-500 text-white px-4 py-2 rounded-lg text-sm font-medium") Evening Celebration
+                                        | 
+                                        div(class="bg-gray-800 rounded-xl p-8 text-center")
+                                            div(class="w-16 h-16 bg-orange-400 rounded-full flex items-center justify-center mx-auto mb-6")
+                                                svg(class="w-8 h-8", width="32", height="32", viewBox="0 0 1200 1200", xmlns="http://www.w3.org/2000/svg")
+                                                    path(d="m1193 1150.3-191.48-507.66c-4.9219-12.891-17.344-21.562-31.172-21.562h-371.02c90.703-112.97 191.95-263.44 191.95-372.42 0-134.53-93.516-243.98-208.59-243.98-62.578 0-111.8 18.281-146.72 54.375-34.922-36.094-84.141-54.375-146.72-54.375-115.08 0-208.59 109.45-208.59 243.98 0 111.09 100.31 260.39 190.55 372.42h-41.484c-13.828 0-26.25 8.6719-31.172 21.562l-191.48 507.66c-8.2031 21.797 7.9688 45 31.172 45h1123.8c23.203 0 39.375-23.203 30.938-45zm-903.75-1079.5c58.125 0 95.625 18.984 117.66 59.766 12.422 22.969 45.469 22.969 58.125 0 22.266-40.781 59.531-59.766 117.66-59.766 78.516 0 142.5 79.688 142.5 177.89 0 126.8-191.02 355.55-289.45 459.84-98.203-102.89-288.98-329.3-288.98-459.84 0-97.969 63.984-177.89 142.5-177.89zm-36.797 616.41h74.531c46.172 52.5 81.328 87.891 85.781 92.344 12.891 12.891 33.984 12.891 46.875-0.23438 4.2188-4.2188 39.141-39.609 84.609-92.109h7.5l15.469 196.41h-389.06zm-99.141 262.73h419.06l14.062 179.3h-500.86zm499.45 179.3-34.922-442.03h329.77l26.484 70.312h-203.2c-18.281 0-33.047 14.766-33.047 33.047s14.766 33.047 33.047 33.047h228.28l63.75 168.98h-200.39c-18.281 0-33.047 14.766-33.047 33.047s14.766 33.047 33.047 33.047h225.23l26.484 70.312h-461.48z", fill="#fff")
+                                            h4(class="font-heading text-4xl text-white font-semibold leading-none mb-6") Intimate Gathering
+                                            p(class="text-gray-400 text-base mb-8 leading-relaxed") Close friends and family join us for this special moment
+                                            div(class="inline-block bg-teal-500 text-white px-4 py-2 rounded-lg text-sm font-medium") 50+ Guests
+                                        | 
+                                        div(class="bg-gray-800 rounded-xl p-8 text-center")
+                                            div(class="w-16 h-16 bg-orange-400 rounded-full flex items-center justify-center mx-auto mb-6")
+                                                svg(class="w-8 h-8", width="32", height="32", viewBox="0 0 1200 1200", xmlns="http://www.w3.org/2000/svg")
+                                                    path(d="m1100.4 1101.1c-10.078-55.547-89.297-109.69-176.95-108.28l-34.219-186.8c100.55-59.766 113.2-307.5 70.312-542.34-5.3906-19.219-18.047-28.359-38.438-26.484l-321.09 58.828-321.09-58.828c-20.391-1.6406-33.047 7.2656-38.438 26.484-42.891 234.84-30.234 482.58 70.312 542.34l-34.219 186.8c-87.656-1.1719-166.88 52.734-176.95 108.28-1.875 19.688 6.5625 32.578 26.484 38.438l303.98 55.781c26.484 0 35.391-11.484 38.438-26.484 10.078-55.547-45-134.3-127.03-164.06l34.219-186.8c91.406-15.938 172.97-162.19 224.3-339.38 51.328 176.95 132.89 323.44 224.3 339.38l34.219 186.8c-82.031 29.766-137.34 108.52-127.03 164.06 3.0469 15.234 11.953 26.719 38.438 26.484l303.98-55.547c19.922-5.8594 28.359-18.984 26.484-38.672zm-710.86 19.453-198.75-36.328c24.375-16.641 63.281-31.406 107.11-23.203 43.594 7.9688 74.766 35.391 91.641 59.531zm-35.391-367.73c-51.562-9.6094-95.391-185.86-54.141-444.61l262.27 48.047c-52.969 256.64-156.8 405.94-208.12 396.56zm491.95 0c-51.562 9.375-155.16-139.69-208.12-396.56l262.03-48.047c41.484 258.52-2.5781 435-53.906 444.61zm-35.625 367.73c16.875-24.141 48.047-51.562 91.875-59.766 43.828-7.9688 82.734 6.5625 107.11 23.203z", fill="#fff")
+                                                    path(d="m587.58 121.88c18.281 0 33.047-14.766 33.047-33.047v-51.094c0-18.281-14.766-33.047-33.047-33.047s-33.047 14.766-33.047 33.047v51.094c0 18.281 15 33.047 33.047 33.047z", fill="#fff")
+                                                    path(d="m755.86 161.95 33.984-37.969c12.188-13.594 11.016-34.453-2.5781-46.641s-34.453-11.016-46.641 2.5781l-33.984 37.969c-12.188 13.594-11.016 34.453 2.5781 46.641s34.453 11.016 46.641-2.5781z", fill="#fff")
+                                                    path(d="m419.53 161.95c12.188 13.594 33.047 14.766 46.641 2.5781s14.766-33.047 2.5781-46.641l-33.984-37.969c-12.188-13.594-33.047-14.766-46.641-2.5781s-14.766 33.047-2.5781 46.641z", fill="#fff")
+                                            h4(class="font-heading text-4xl text-white font-semibold leading-none mb-6") Photography Experience
+                                            p(class="text-gray-400 text-base mb-8 leading-relaxed") Professional photos with the city skyline as our backdrop
+                                            div(class="inline-block bg-teal-500 text-white px-4 py-2 rounded-lg text-sm font-medium") Golden Hour
             thinking
                 |         Looking at the screenshot, I can see three cards/sections arranged horizontally: 1. Left card: "Ceremony & Reception" with a clock icon, text about "An intimate celebration at the top of Minneapolis", "Evening Celebration" 2. Middle card: "Intimate Gathering" with a people/group icon, text about "Close friends and family join us for this special moment", "50+ Guests" 3. Right card: "Photography Experience" with a camera icon, text about "Professional photos with the city skyline as our backdrop", "Golden Hour" The cards appear to have a dark background with orange/amber colored icons and white text. Each card has a title, descriptive text, and what appears to be a highlight or tag at the bottom. From the reference elements provided, I need to use the Tailwind framework and create a similar layout. I can see various elements like headings, buttons, forms, etc. that I can use as reference for styling. Looking at the color scheme: - Dark background (appears to be dark blue/navy) - Orange/amber colored icons - White text - Cards seem to have rounded corners I'll create three cards in a horizontal layout using flexbox, with appropriate icons (using placeholder images), headings, descriptive text, and highlight tags.
                 |         
-                div(class="bg-gray-900 py-16 px-4")
-                    div(class="max-w-6xl mx-auto")
-                        div(class="grid md:grid-cols-3 gap-6")
-                            | 
-                            div(class="bg-gray-800 rounded-xl p-8 text-center")
-                                div(class="w-16 h-16 bg-orange-400 rounded-full flex items-center justify-center mx-auto mb-6")
-                                    img(class="w-8 h-8", src="https://placehold.co/32x32", alt="Clock icon")
-                                h4(class="font-heading text-4xl text-white font-semibold leading-none mb-6") Ceremony & Reception
-                                p(class="text-gray-400 text-base mb-8 leading-relaxed") An intimate celebration at the top of Minneapolis
-                                div(class="inline-block bg-teal-500 text-white px-4 py-2 rounded-lg text-sm font-medium") Evening Celebration
-                            | 
-                            div(class="bg-gray-800 rounded-xl p-8 text-center")
-                                div(class="w-16 h-16 bg-orange-400 rounded-full flex items-center justify-center mx-auto mb-6")
-                                    img(class="w-8 h-8", src="https://placehold.co/32x32", alt="People icon")
-                                h4(class="font-heading text-4xl text-white font-semibold leading-none mb-6") Intimate Gathering
-                                p(class="text-gray-400 text-base mb-8 leading-relaxed") Close friends and family join us for this special moment
-                                div(class="inline-block bg-teal-500 text-white px-4 py-2 rounded-lg text-sm font-medium") 50+ Guests
-                            | 
-                            div(class="bg-gray-800 rounded-xl p-8 text-center")
-                                div(class="w-16 h-16 bg-orange-400 rounded-full flex items-center justify-center mx-auto mb-6")
-                                    img(class="w-8 h-8", src="https://placehold.co/32x32", alt="Camera icon")
-                                h4(class="font-heading text-4xl text-white font-semibold leading-none mb-6") Photography Experience
-                                p(class="text-gray-400 text-base mb-8 leading-relaxed") Professional photos with the city skyline as our backdrop
-                                div(class="inline-block bg-teal-500 text-white px-4 py-2 rounded-lg text-sm font-medium") Golden Hour
             section(class="relative py-12 sm:py-24 bg-body overflow-hidden")
                 div(class="max-w-md mx-auto md:max-w-none pt-8 border-t-2 border-violet-700")
                     div(class="flex mb-3 items-center justify-center h-8 w-8 rounded-full bg-sky-500")

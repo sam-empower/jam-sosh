@@ -48,7 +48,12 @@
   margin-top: -25px;
   Z-Index: -20
 }
-.animate-spinStar {
-  background-color: #1d2579
+.star-image {
+  z-index: 10;
+  filter: drop-shadow(0 0 5px rgba(255, 215, 0, 0.7));
+}
+
+.star-large, .star-small {
+  z-index: 10;
 }
 
