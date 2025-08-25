@@ -1,0 +1,420 @@
+html(lang="en")
+    head
+        title Love-Celebration — Homepage
+        meta(charset="utf-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1, shrink-to-fit=no")
+        link(rel="preconnect", href="https://fonts.gstatic.com")
+        link(rel="stylesheet", href="https://fonts.googleapis.com/css?family=Neonderthaw:400|Ephesis:400|Quicksand:400,500,600&subset=latin,latin-ext,vietnamese")
+        link(href="https://api.fontshare.com/v2/css?f[]=clash-display@200,400,700,500,600,300&display=swap", rel="stylesheet")
+        link(rel="stylesheet", href="css/tailwind/tailwind.min.css")
+        link(rel="stylesheet", href="css/main.css")
+        link(rel="icon", type="image/png", sizes="32x32", href="shuffle-for-tailwind.png")
+        script(src="https://cdn.jsdelivr.net/npm/alpinejs@3.13.3/dist/cdn.min.js", defer="defer")
+    body(class="antialiased bg-body text-body font-body")
+        div(class="hero-airplane-window-image relative flex flex-col p-10 h-full")
+            section(data-from-ai="true", x-data="{ mobileNavOpen: false }", class="relative pb-8 bg-body overflow-hidden")
+                nav(class="relative z-10 py-7")
+                    div(class="container mx-auto px-4")
+                        div(class="relative flex items-center justify-between")
+                            a(class="inline-block", href="#")
+                                div(class="text-white text-xl font-bold logo-text") Jam Sosh
+                            div(class="flex items-center justify-end")
+                                div(class="hidden lg:block mr-10")
+                                    a(class="inline-flex h-11 py-2 px-4 items-center justify-center text-sm font-medium uppercase text-black hover:text-white bg-violet-500 hover:bg-violet-600 transition duration-200 rounded-full", href="#") RSVP
+                                button(x-on:click="mobileNavOpen = !mobileNavOpen", class="text-white hover:text-violet-500")
+                                    svg(id="svg_f907a38f7b97260053dc5c9deea985fc", width="32", height="32", viewbox="0 0 32 32", fill="none", xmlns="http://www.w3.org/2000/svg")
+                img(class="absolute top-0 right-0", src="casper-assets/headers/circle-double-element-dark.svg", alt="")
+                div(class="relative py-10 hero-position")
+                    img(class="hidden sm:block absolute bottom-0 right-0 xl:mr-20 md:mb-10 animate-spinStar", src="casper-assets/headers/blink.png", alt="")
+                    img(class="hidden sm:block absolute top-0 left-0 md:ml-16 mt-4 animate-spinStar", src="casper-assets/headers/blink-sm.png", alt="")
+                    div(class="container mx-auto px-4")
+                        div(class="text-center")
+                            h1(class="font-heading text-6xl md:text-8xl xl:text-9xl font-semibold text-white tracking-tight")
+                                span(class="headline") Jam Sosh
+                div(class="relative container mx-auto px-4 py-8 -mt-8")
+                    div(class="text-center")
+                        button(class="inline-flex h-14 py-3 px-8 items-center justify-center text-lg font-semibold uppercase text-black hover:text-white bg-violet-500 hover:bg-violet-600 transition duration-200 rounded-full mb-8") RSVP NOW
+                div(class="relative container mx-auto px-4")
+                    div(class="flex flex-wrap -mx-4")
+                        div(class="w-full lg:w-1/3 px-4 mb-8 lg:mb-0 color-bg")
+                            a(class="group block max-w-md mx-auto lg:max-w-none bg-radial to-indigo-900 from-blueGray-800 rounded-3xl overflow-hidden", href="#")
+                                div(class="relative h-148 bg-opacity-0 bg-blueGray-800 group-hover:bg-opacity-100 transition duration-500")
+                                    div(class="absolute top-0 left-0 w-full h-full flex items-center justify-center color-bg")
+                                        img(class="h-96 transform group-hover:scale-105 transition duration-300 hero-image", src="images/572FC79D-1AF5-4575-B1C5-C477E8DF9E4A-1-105-c-jpeg-1755875317890.webp", alt="")
+                        div(class="w-full lg:w-1/3 px-4 mb-8 lg:mb-0")
+                            a(class="group block max-w-md mx-auto lg:max-w-none bg-radial to-orange-800 from-orange-600 rounded-3xl overflow-hidden", href="#")
+                                div(class="relative h-148 bg-opacity-0 bg-orange-600 group-hover:bg-opacity-100 transition duration-500")
+                                    div(class="absolute top-0 left-0 w-full h-full flex items-center justify-center")
+                                        img(class="h-96 transform group-hover:scale-105 transition duration-300 hero-image", src="images/736B0441-9BAB-4403-AF7E-3FEE4ACECF3E-1-105-c-jpeg-1755876170732.webp", alt="")
+                                    div(class="relative flex flex-col p-10 h-full")
+                        div(class="w-full lg:w-1/3 px-4")
+                            a(class="group block max-w-md mx-auto lg:max-w-none bg-radial to-teal-800 from-teal-600 rounded-3xl overflow-hidden", href="#")
+                                div(class="relative h-148 bg-opacity-0 bg-teal-600 group-hover:bg-opacity-100 transition duration-500")
+                                    div(class="absolute top-0 left-0 w-full h-full flex items-center justify-center")
+                                        img(class="h-96 px-4 transform group-hover:scale-105 transition duration-300 hero-image", src="images/75CB399F-473B-4E33-AA4D-6B6A8F97D850-1-105-c-jpeg-1755876323696.webp", alt="")
+                                    div(class="relative flex flex-col p-10 h-full")
+                div(:class="{'block': mobileNavOpen, 'hidden': !mobileNavOpen}", class="hidden fixed top-0 left-0 bottom-0 w-5/6 max-w-md z-50")
+                    div(x-on:click="mobileNavOpen = !mobileNavOpen", class="fixed inset-0 bg-violet-900 opacity-20")
+                    nav(class="relative flex flex-col py-7 px-10 w-full h-full bg-white overflow-y-auto")
+                        div(class="flex mb-auto items-center")
+                            a(class="inline-block mr-auto", href="#")
+                                div(class="text-black text-xl font-bold") Jam Sosh
+                            button(x-on:click="mobileNavOpen = !mobileNavOpen")
+                                svg(id="svg_de6999e6e458378c04262f4eb1472fe9", width="24", height="24", viewbox="0 0 24 24", fill="none", xmlns="http://www.w3.org/2000/svg")
+                        div(class="py-12 mb-auto")
+                            ul(class="flex-col")
+                                li(class="mb-6")
+                                    a(class="inline-block text-base text-black font-medium uppercase", href="#") FEATURED
+                                li(class="mb-6")
+                                    a(class="inline-block text-base text-black font-medium uppercase", href="#") SOLUTIONS
+                                li(class="mb-6")
+                                    a(class="inline-block text-base text-black font-medium uppercase", href="#") PRODUCTS
+                                li
+                                    a(class="inline-block text-base text-black font-medium uppercase", href="#") ARTICLES
+                        div
+                            a(class="flex py-2 px-4 mb-4 items-center justify-center text-sm font-medium uppercase text-violet-900 hover:text-violet-500", href="#") SIGN IN
+                            a(class="flex h-11 py-2 px-4 items-center justify-center text-sm font-medium uppercase text-black hover:text-white bg-violet-500 hover:bg-violet-600 transition duration-200 rounded-full", href="#") SIGN UP
+            section(class="relative pb-12 pt-20 md:pb-20 lg:pb-24 lg:pt-32 overflow-hidden")
+                div(class="container mx-auto px-4")
+                    div(class="relative max-w-8xl mx-auto")
+                        div(class="relative px-8 py-20 rounded-5xl overflow-hidden")
+                            img(class="absolute top-0 left-0 w-full h-full object-cover", src="casper-assets/cta/bg-gradient-banner.png", alt="")
+                            div(class="relative max-w-5xl mx-auto text-center")
+                                h3(class="font-heading text-2xl lg:text-4xl text-black font-medium leading-tight mb-8") Ready to collaborate?
+                                h2(class="font-heading text-4xl xs:text-5xl lg:text-6xl text-black font-medium tracking-tight mb-8") Sign up & transform your customer interactions
+                                a(class="group inline-flex w-full sm:w-auto h-14 mb-8 px-7 items-center justify-center text-base font-medium text-black hover:text-violet-800 bg-violet-500 hover:bg-white transition duration-200 rounded-full", href="#")
+                                    span(class="mr-2") START FREE TRIAL
+                                    svg(width="24", height="24", viewbox="0 0 24 24", fill="none", xmlns="http://www.w3.org/2000/svg")
+                                        path(d="M17.9199 6.62C17.8185 6.37565 17.6243 6.18147 17.3799 6.08C17.2597 6.02876 17.1306 6.00158 16.9999 6H6.99994C6.73472 6 6.48037 6.10536 6.29283 6.29289C6.1053 6.48043 5.99994 6.73478 5.99994 7C5.99994 7.26522 6.1053 7.51957 6.29283 7.70711C6.48037 7.89464 6.73472 8 6.99994 8H14.5899L6.28994 16.29C6.19621 16.383 6.12182 16.4936 6.07105 16.6154C6.02028 16.7373 5.99414 16.868 5.99414 17C5.99414 17.132 6.02028 17.2627 6.07105 17.3846C6.12182 17.5064 6.19621 17.617 6.28994 17.71C6.3829 17.8037 6.4935 17.8781 6.61536 17.9289C6.73722 17.9797 6.86793 18.0058 6.99994 18.0058C7.13195 18.0058 7.26266 17.9797 7.38452 17.9289C7.50638 17.8781 7.61698 17.8037 7.70994 17.71L15.9999 9.41V17C15.9999 17.2652 16.1053 17.5196 16.2928 17.7071C16.4804 17.8946 16.7347 18 16.9999 18C17.2652 18 17.5195 17.8946 17.707 17.7071C17.8946 17.5196 17.9999 17.2652 17.9999 17V7C17.9984 6.86932 17.9712 6.74022 17.9199 6.62Z", fill="currentColor")
+                                p(class="text-base text-black tracking-tight")
+                                    span Join
+                                    |                         
+                                    span(class="font-medium") 50,000+
+                                    |                         
+                                    span other creators across our communities.
+            div(class="bg-gray-900 py-16 px-4")
+                div(class="max-w-6xl mx-auto")
+                    div(class="grid md:grid-cols-3 gap-6")
+                        | 
+                        div(class="bg-gray-800 rounded-xl p-8 text-center")
+                            div(class="w-16 h-16 bg-orange-400 rounded-full flex items-center justify-center mx-auto mb-6")
+                                img(class="w-8 h-8", src="https://placehold.co/32x32", alt="Clock icon")
+                            h4(class="font-heading text-4xl text-white font-semibold leading-none mb-6") Ceremony & Reception
+                            p(class="text-gray-400 text-base mb-8 leading-relaxed") An intimate celebration at the top of Minneapolis
+                            div(class="inline-block bg-teal-500 text-white px-4 py-2 rounded-lg text-sm font-medium") Evening Celebration
+                        | 
+                        div(class="bg-gray-800 rounded-xl p-8 text-center")
+                            div(class="w-16 h-16 bg-orange-400 rounded-full flex items-center justify-center mx-auto mb-6")
+                                img(class="w-8 h-8", src="https://placehold.co/32x32", alt="People icon")
+                            h4(class="font-heading text-4xl text-white font-semibold leading-none mb-6") Intimate Gathering
+                            p(class="text-gray-400 text-base mb-8 leading-relaxed") Close friends and family join us for this special moment
+                            div(class="inline-block bg-teal-500 text-white px-4 py-2 rounded-lg text-sm font-medium") 50+ Guests
+                        | 
+                        div(class="bg-gray-800 rounded-xl p-8 text-center")
+                            div(class="w-16 h-16 bg-orange-400 rounded-full flex items-center justify-center mx-auto mb-6")
+                                img(class="w-8 h-8", src="https://placehold.co/32x32", alt="Camera icon")
+                            h4(class="font-heading text-4xl text-white font-semibold leading-none mb-6") Photography Experience
+                            p(class="text-gray-400 text-base mb-8 leading-relaxed") Professional photos with the city skyline as our backdrop
+                            div(class="inline-block bg-teal-500 text-white px-4 py-2 rounded-lg text-sm font-medium") Golden Hour
+            section(x-data="{ showContent: false }", class="relative py-12 md:py-24 lg:py-32 overflow-hidden bg-neutral-50")
+                img(class="hidden md:block absolute top-0 right-0 mt-20 mr-20 xl:mr-64 z-10", src="casper-assets/services/blink-star.png", alt="")
+                div(class="relative max-w-2xl mx-auto mb-24 text-center")
+                    h2(class="font-heading text-4xl xs:text-5xl sm:text-6xl md:text-7xl font-medium tracking-tight mb-6 text-black") Our Trips Together
+                    p(class="max-w-xl mx-auto text-xl leading-relaxed tracking-tight mb-8") How We Met
+                    a(x-show="!showContent", x-on:click.prevent="showContent = true", class="group inline-flex w-full sm:w-auto h-14 px-7 items-center justify-center text-base font-medium text-black hover:text-violet-800 bg-violet-500 hover:bg-white transition duration-200 rounded-full", href="#")
+                        svg(width="24", height="24", viewbox="0 0 24 24", fill="none", xmlns="http://www.w3.org/2000/svg")
+                            path(d="M17.9199 6.62C17.8185 6.37565 17.6243 6.18147 17.3799 6.08C17.2597 6.02876 17.1306 6.00158 16.9999 6H6.99994C6.73472 6 6.48037 6.10536 6.29283 6.29289C6.1053 6.48043 5.99994 6.73478 5.99994 7C5.99994 7.26522 6.1053 7.51957 6.29283 7.70711C6.48037 7.89464 6.73472 8 6.99994 8H14.5899L6.28994 16.29C6.19621 16.383 6.12182 16.4936 6.07105 16.6154C6.02028 16.7373 5.99414 16.868 5.99414 17C5.99414 17.132 6.02028 17.2627 6.07105 17.3846C6.12182 17.5064 6.19621 17.617 6.28994 17.71C6.3829 17.8037 6.4935 17.8781 6.61536 17.9289C6.73722 17.9797 6.86793 18.0058 6.99994 18.0058C7.13195 18.0058 7.26266 17.9797 7.38452 17.9289C7.50638 17.8781 7.61698 17.8037 7.70994 17.71L15.9999 9.41V17C15.9999 17.2652 16.1053 17.5196 16.2928 17.7071C16.4804 17.8946 16.7347 18 16.9999 18C17.2652 18 17.5195 17.8946 17.707 17.7071C17.8946 17.5196 17.9999 17.2652 17.9999 17V7C17.9984 6.86932 17.9712 6.74022 17.9199 6.62Z", fill="currentColor")
+                div(class="max-w-md lg:max-w-3xl xl:max-w-6xl mx-auto")
+                    div(x-show="showContent", class="visibility-item", style="display: none;")
+                        div(class="flex flex-wrap -mx-4 mb-16")
+                            div(class="w-full lg:w-1/2 px-4 order-last lg:order-first")
+                                img(class="block object-cover rounded-3xl", src="casper-assets/portfolio/portfolio-image-square-2.png", alt="")
+                            div(class="w-full lg:w-1/2 px-4 mb-12 lg:mb-0")
+                                div(class="flex flex-col max-w-sm lg:max-w-xs xl:max-w-sm lg:ml-auto h-full items-start text-black")
+                                    h4(class="text-4xl font-medium mb-6") Thunder Bay
+                                    p(class="text-sm leading-snug mb-6") Our first overnight trip together, for a long hike in eastern Canada.
+                    div(class="flex flex-wrap -mx-4 mb-16")
+                        div(class="w-full lg:w-1/2 px-4 mb-12 lg:mb-0")
+                            div(class="flex flex-col max-w-sm lg:max-w-xs xl:max-w-sm h-full items-start text-black")
+                                h4(class="text-4xl font-medium mb-6") Morocco
+                                p(class="text-sm leading-snug mb-6") Our first holidays together and our first intercontinental trip took us to the medinas of Fez, the Sahara Desert, and the riads of Morcco.
+                                div(class="flex flex-wrap -mb-2")
+                                    span(class="inline-block px-5 py-3 mb-2 mr-2 text-sm font-medium text-white bg-white bg-opacity-20 uppercase rounded-full") WEBSITE
+                                    |                   
+                                    span(class="inline-block px-5 py-3 mb-2 mr-2 text-sm font-medium text-white bg-white bg-opacity-20 uppercase rounded-full") WEBFLOW
+                                    |                   
+                                    span(class="inline-block px-5 py-3 mb-2 mr-2 text-sm font-medium text-white bg-white bg-opacity-20 uppercase rounded-full") UI DESIGN
+                        div(class="w-full lg:w-1/2 px-4")
+                            img(class="block object-cover rounded-3xl", src="casper-assets/portfolio/portfolio-image-square-3.png", alt="")
+                    div(class="flex flex-wrap -mx-4 mb-16")
+                        div(class="w-full lg:w-1/2 px-4 order-last lg:order-first")
+                            img(class="block object-cover rounded-3xl", src="casper-assets/portfolio/portfolio-image-square-2.png", alt="")
+                        div(class="w-full lg:w-1/2 px-4 mb-12 lg:mb-0")
+                            div(class="flex flex-col max-w-sm lg:max-w-xs xl:max-w-sm lg:ml-auto h-full items-start")
+                                h4(class="text-4xl font-medium mb-6") Korea
+                                p(class="text-sm leading-snug mb-6") What better place to celebrate Josh's 31st birthday than one of his ancestral countries, Korea!
+                                div(class="flex flex-wrap -mb-2")
+                                    span(class="inline-block px-5 py-3 mb-2 mr-2 text-sm font-medium text-white bg-white bg-opacity-20 uppercase rounded-full") WEBSITE
+                                    |                   
+                                    |                   
+                                    span(class="inline-block px-5 py-3 mb-2 mr-2 text-sm font-medium text-white bg-white bg-opacity-20 uppercase rounded-full") UI DESIGN
+                                    |                   
+                                    span(class="inline-block px-5 py-3 mb-2 text-sm font-medium text-white bg-white bg-opacity-20 uppercase rounded-full") DEVELOPMENT
+                    div(class="flex flex-wrap -mx-4 mb-16")
+                        div(class="w-full lg:w-1/2 px-4 mb-12 lg:mb-0")
+                            div(class="flex flex-col max-w-sm lg:max-w-xs xl:max-w-sm h-full items-start")
+                                h4(class="text-4xl font-medium mb-6") Patagonia
+                                p(class="text-sm leading-snug mb-6") One of the most physically demanding trips we've ever done!
+                                div(class="pt-4 mt-auto")                   
+                                |                 
+                        div(class="w-full lg:w-1/2 px-4")
+                            img(class="block object-cover rounded-3xl", src="casper-assets/portfolio/portfolio-image-square-1.png", alt="")
+            div
+            section(class="py-16 bg-neutral-50")
+                div(class="container mx-auto px-4")
+                    div(class="max-w-4xl mx-auto")
+                        div(class="text-center mb-16")
+                            h2(class="font-heading text-5xl text-black font-semibold leading-none mb-6", contenteditable="false") Headline
+                            p(class="text-xl text-gray-500 tracking-tight mb-8", contenteditable="false") Text
+                        div(class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16")
+                            div
+                                img(class="w-full h-96 object-cover rounded-xl", src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=600&h=400&fit=crop", alt="")
+                            div
+                                h3(class="font-heading text-3xl text-black font-semibold leading-none mb-6") How We Met
+                                p(class="text-base text-gray-500 tracking-tight mb-6") It was a sunny day in Minneapolis when our paths first crossed at a local coffee shop. What started as a casual conversation over lattes turned into hours of deep connection and laughter. We knew there was something special from that very first day.
+                                p(class="text-base text-gray-500 tracking-tight mb-6") Five years later, countless adventures, and one pandemic that only made us stronger, we're ready to celebrate our love with all of you in the city where it all began.
+                        div(class="bg-white rounded-xl p-8 mb-16")
+                            form(action="#", method="post", id="rsvp", class="")
+                                div(class="text-center mb-8")
+                                    h3(class="font-heading text-3xl text-black font-semibold leading-none mb-4") RSVP
+                                    p(class="text-base text-gray-500 tracking-tight") We can't wait to celebrate with you! Please let us know if you'll be joining us.
+                                div(class="grid grid-cols-1 md:grid-cols-2 gap-6")
+                                    div(class="mb-4")
+                                        label(class="block mb-2 text-sm font-medium leading-snug", for="") Your Name
+                                        input(class="block w-full py-3 px-4 h-12 bg-gray-50 border border-gray-200 rounded-lg text-sm placeholder-gray-500 text-black outline-none focus:border-violet-500", type="text", name="name", placeholder="Full Name")
+                                    div(class="mb-4")
+                                        label(class="block mb-2 text-sm font-medium leading-snug", for="") Email
+                                        input(class="block w-full py-3 px-4 h-12 bg-gray-50 border border-gray-200 rounded-lg text-sm placeholder-gray-500 text-black outline-none focus:border-violet-500", type="email", name="email", placeholder="your@email.com")
+                                div(class="mb-6")
+                                    label(class="block mb-2 text-sm font-medium leading-snug", for="") Will you be attending?
+                                    div(class="flex flex-wrap items-center mb-4")
+                                        div(class="mr-6")
+                                            label(class="custom-checkbox flex items-center relative h-8 cursor-pointer")
+                                                span(class="inline-block ml-6 text-sm text-gray-600") Yes, I'll be there!
+                                                input(class="absolute top-0 left-0 transform translate-y-1/2 w-4 h-4 opacity-0", type="radio", name="attendance", value="yes")
+                                                span(class="custom-check absolute top-0 left-0 transform translate-y-1/2 flex h-4 w-4 items-center justify-center bg-white border-2 border-violet-400 rounded-full")
+                                                    span(class="w-2 h-2 bg-violet-500 rounded-full opacity-0")
+                                        div
+                                            label(class="custom-checkbox flex items-center relative h-8 cursor-pointer")
+                                                span(class="inline-block ml-6 text-sm text-gray-600") Sorry, can't make it
+                                                input(class="absolute top-0 left-0 transform translate-y-1/2 w-4 h-4 opacity-0", type="radio", name="attendance", value="no")
+                                                span(class="custom-check absolute top-0 left-0 transform translate-y-1/2 flex h-4 w-4 items-center justify-center bg-white border-2 border-violet-400 rounded-full")
+                                                    span(class="w-2 h-2 bg-violet-500 rounded-full opacity-0")
+                                div(class="mb-6")
+                                    label(class="block mb-2 text-sm font-medium leading-snug", for="") Number of Guests
+                                    select(class="w-full cursor-pointer py-3 px-4 h-12 bg-gray-50 border border-gray-200 rounded-lg text-sm text-black outline-none appearance-none focus:border-violet-500", name="guests")
+                                        option Just me
+                                        option Me + 1
+                                        option Me + 2
+                                        option Me + 3
+                                div(class="mb-6")
+                                    label(class="block mb-2 text-sm font-medium leading-snug", for="") Special Notes
+                                    textarea(class="block w-full py-3 px-4 h-24 bg-gray-50 border border-gray-200 rounded-lg text-sm placeholder-gray-500 text-black outline-none resize-none focus:border-violet-500", name="notes", rows="3", placeholder="Dietary restrictions, song requests, or just say hi!")
+                                button(class="group inline-flex w-full md:w-auto h-14 px-8 items-center justify-center text-base font-medium text-white bg-violet-500 hover:bg-violet-600 transition duration-200 rounded-full", type="submit")
+                                    span SEND RSVP
+                        div(class="grid grid-cols-1 md:grid-cols-3 gap-8")
+                            div(class="text-center")
+                                h4(class="font-heading text-2xl text-black font-semibold leading-none mb-4") Venue
+                                p(class="text-base text-gray-500 tracking-tight mb-2") The Historic Depot
+                                p(class="text-base text-gray-500 tracking-tight") 225 3rd Ave S, Minneapolis, MN 55401
+                            div(class="text-center")
+                                h4(class="font-heading text-2xl text-black font-semibold leading-none mb-4") Date & Time
+                                p(class="text-base text-gray-500 tracking-tight mb-2") Saturday, June 15th, 2024
+                                p(class="text-base text-gray-500 tracking-tight") Ceremony at 4:00 PM
+                                p(class="text-base text-gray-500 tracking-tight") Reception to follow
+                            div(class="text-center")
+                                h4(class="font-heading text-2xl text-black font-semibold leading-none mb-4") Dress Code
+                                p(class="text-base text-gray-500 tracking-tight mb-2") Cocktail Attire
+                                p(class="text-base text-gray-500 tracking-tight") Think garden party elegant
+            footer(class="bg-white py-12 border-t border-gray-100")
+                div(class="container mx-auto px-4")
+                    div(class="max-w-4xl mx-auto text-center")
+                        h5(class="font-heading text-2xl text-black font-semibold leading-none mb-6") Questions?
+                        p(class="text-base text-gray-500 tracking-tight mb-6") We're here to help! Reach out with any questions about travel, accommodations, or the celebration.
+                        div(class="flex flex-wrap justify-center items-center gap-6")
+                            a(class="inline-block text-base font-medium text-violet-600 hover:text-violet-500", href="mailto:wedding@lovecelebration.com") wedding@lovecelebration.com
+                            span(class="text-gray-300") |
+                            a(class="inline-block text-base font-medium text-violet-600 hover:text-violet-500", href="tel:+16125551234") (612) 555-1234
+                        div(class="mt-8 pt-8 border-t border-gray-100")
+                            p(class="text-sm text-gray-400") © 2024 Love Celebration. Made with ❤️ in Minneapolis.
+            section(data-from-ai="false", class="relative py-12 md:py-24 overflow-hidden bg-slate-50")
+                img(class="absolute bottom-0 right-0", src="casper-assets/features/double-line-circle.svg", alt="")
+                div(class="relative container mx-auto px-4")
+                    div(class="")
+                        div(class="max-w-xl mx-auto mb-16 text-center")
+                            h2(class="font-heading text-4xl xs:text-5xl sm:text-6xl md:text-7xl font-medium tracking-tight mb-6") Travel Information
+                            p(class="text-xl text-gray-400") Thank you for joining us! We hope you find it's a smooth experience in a lovely city.
+                        div(class="flex flex-wrap -mx-4")
+                            div(class="w-full lg:w-1/3 px-4 mb-8 lg:mb-0")
+                                div(class="max-w-md mx-auto h-full p-8 rounded-3xl shadow-box-violet overflow-hidden bg-opacity-90 bg-blueGray-900")
+                                    div(class="flex mb-12 items-center")
+                                        div(class="flex-shrink-0 flex mr-4 items-center justify-center w-16 h-16 rounded-full bg-green-500")
+                                            svg(width="24", height="24", viewbox="0 0 24 24", fill="none", xmlns="http://www.w3.org/2000/svg")
+                                                path(d="M11.6799 16.9298L15.7499 20.9998L17.5399 19.2098C17.6441 19.106 17.7241 18.9805 17.7743 18.8422C17.8244 18.7039 17.8434 18.5563 17.8299 18.4098L17.1799 11.2998", stroke="white", stroke-width="2", stroke-linecap="round", stroke-linejoin="round")
+                                                path(d="M9.36994 4.71L7.99994 6.13M9.36994 17.46C9.4629 17.5537 9.5735 17.6281 9.69536 17.6789C9.81722 17.7297 9.94793 17.7558 10.0799 17.7558C10.212 17.7558 10.3427 17.7297 10.4645 17.6789C10.5864 17.6281 10.697 17.5537 10.7899 17.46L18.6999 9.55C20.1713 8.07754 20.9984 6.08157 20.9999 4C20.9999 3.73478 20.8946 3.48043 20.707 3.29289C20.5195 3.10536 20.2652 3 19.9999 3C17.9184 3.00151 15.9224 3.82867 14.4499 5.3L6.53994 13.21C6.44621 13.303 6.37182 13.4136 6.32105 13.5354C6.27028 13.6573 6.24414 13.788 6.24414 13.92C6.24414 14.052 6.27028 14.1827 6.32105 14.3046C6.37182 14.4264 6.44621 14.537 6.53994 14.63L9.36994 17.46ZM17.8699 16L19.2899 14.59L17.8699 16Z", stroke="white", stroke-width="2", stroke-linecap="round", stroke-linejoin="round")
+                                                path(d="M12.75 6.82022L5.59 6.17022C5.44353 6.15675 5.2959 6.17575 5.15761 6.22588C5.01933 6.27601 4.89381 6.35602 4.79 6.46022L3 8.25022L7.09 12.3402", stroke="white", stroke-width="2", stroke-linecap="round", stroke-linejoin="round")
+                                        div
+                                            h4(class="text-2xl font-medium text-white leading-tight")
+                                                span(contenteditable="false") Arriving
+                                    p(class="text-xl text-white", contenteditable="false") Room Block Code: HOPKINS
+                                    p(class="text-xl text-white", contenteditable="false") If you've never been to Minnesota before, make sure to check out our favorite spots in the Twin Cities!
+                            div(class="w-full lg:w-1/3 px-4 mb-8 lg:mb-0")
+                                div(class="max-w-md mx-auto h-full p-8 rounded-3xl shadow-box-orange overflow-hidden bg-orange-700 bg-opacity-90")
+                                    div(class="flex mb-12 items-center")
+                                        div(class="flex-shrink-0 flex mr-4 items-center justify-center w-16 h-16 rounded-full bg-yellow-700")
+                                            svg(width="24", height="24", viewbox="0 0 24 24", fill="none", xmlns="http://www.w3.org/2000/svg")
+                                                path(d="M3 3V2C2.44772 2 2 2.44772 2 3H3ZM18.293 14.293L17.3818 13.8809C17.2104 14.2601 17.2916 14.7058 17.5859 15.0001L18.293 14.293ZM21 17L21.7071 17.7071C22.0976 17.3166 22.0976 16.6834 21.7071 16.2929L21 17ZM17 21L16.2929 21.7071C16.6834 22.0976 17.3166 22.0976 17.7071 21.7071L17 21ZM14.293 18.293L15.0001 17.5859C14.7058 17.2916 14.2601 17.2104 13.8809 17.3818L14.293 18.293ZM11 2H3V4H11V2ZM20 11C20 6.02944 15.9706 2 11 2V4C14.866 4 18 7.13401 18 11H20ZM19.2041 14.7051C19.7157 13.5738 20 12.3188 20 11H18C18 12.029 17.7786 13.0036 17.3818 13.8809L19.2041 14.7051ZM17.5859 15.0001L20.2929 17.7071L21.7071 16.2929L19.0001 13.5859L17.5859 15.0001ZM20.2929 16.2929L16.2929 20.2929L17.7071 21.7071L21.7071 17.7071L20.2929 16.2929ZM17.7071 20.2929L15.0001 17.5859L13.5859 19.0001L16.2929 21.7071L17.7071 20.2929ZM11 20C12.3188 20 13.5738 19.7157 14.7051 19.2041L13.8809 17.3818C13.0036 17.7786 12.029 18 11 18V20ZM2 11C2 15.9706 6.02944 20 11 20V18C7.13401 18 4 14.866 4 11H2ZM2 3V11H4V3H2Z", fill="white")
+                                                ellipse(cx="11", cy="11", rx="2", ry="2", transform="rotate(-180 11 11)", fill="white")
+                                                path(d="M3 3L11 11", stroke="white", stroke-width="2", stroke-linecap="round", stroke-linejoin="round")
+                                        div
+                                            h4(class="text-2xl font-medium text-white leading-tight")
+                                                span(class="block", contenteditable="false") Hotel Stay
+                                    p(class="text-xl text-white", contenteditable="false") Hotel: Marquette Hotel, inside IDS Center
+                                    p(class="text-xl text-white", contenteditable="false") Room Block Code: HOPKINS
+                            div(class="w-full lg:w-1/3 px-4")
+                                div(class="max-w-md mx-auto h-full p-8 rounded-3xl shadow-box-green overflow-hidden bg-green-700")
+                                    div(class="flex mb-12 items-center")
+                                        div(class="flex-shrink-0 flex mr-4 items-center justify-center w-16 h-16 rounded-full bg-sky-500")
+                                            svg(width="24", height="24", viewbox="0 0 24 24", fill="none", xmlns="http://www.w3.org/2000/svg")
+                                                path(d="M6 9C6 5.68629 8.68629 3 12 3V3C15.3137 3 18 5.68629 18 9V15C18 18.3137 15.3137 21 12 21V21C8.68629 21 6 18.3137 6 15V9Z", stroke="white", stroke-width="2", stroke-linejoin="round")
+                                                path(d="M12 7L12 11", stroke="white", stroke-width="2", stroke-linecap="round", stroke-linejoin="round")
+                                        div
+                                            h4(class="text-2xl font-medium text-white leading-tight")
+                                                span(class="block") About Minnesota
+                                                |                               
+                                                span Insights:
+                                    p(class="text-xl text-white") If you've never been to Minnesota before, make sure to check out our favorite spots in the Twin Cities!
+            section(class="relative py-12 md:py-24 bg-body overflow-hidden")
+                img(class="absolute bottom-0 left-0 w-full", src="casper-assets/faq/gradient-line-triangle.png", alt="")
+                div(class="relative container mx-auto px-4")
+                    div(class="absolute top-0 left-0 -ml-40 -mt-80 w-186 h-186 z-10 bg-gradient-to-t from-purple-600 via-darkBlue-900 to-transparent rounded-full filter blur-4xl")
+                    div(class="absolute bottom-0 right-0 mb-52 w-160 h-160 z-10 bg-gradient-to-t from-violet-900 via-darkBlue-900 to-transparent rounded-full filter blur-4xl")
+                    div(class="relative z-10 text-center mb-14")
+                        h2(class="font-heading text-4xl xs:text-5xl sm:text-6xl md:text-7xl font-medium text-white tracking-tight mb-8") Frequently Ask Questions
+                        p(class="text-lg text-gray-500 tracking-tight") Nunc et tellus non erat accumsan aliquam eget non mi.
+                    div(class="relative z-10 max-w-2xl xl:max-w-4xl mx-auto")
+                        button(x-data="{ accordion: false }", x-on:click="accordion = !accordion", class="group block w-full p-8 mb-6 text-left bg-white rounded-3xl")
+                            div(class="flex items-start justify-between")
+                                div(class="pr-4")
+                                    h4(class="text-xl text-black group-hover:text-violet-500 tracking-tight font-medium") Do you provide a complete design style?
+                                    div(x-ref="container", :style="accordion ? 'max-height: ' + $refs.container.scrollHeight + 'px' : ''", class="overflow-hidden max-h-0 duration-500")
+                                        p(class="max-w-xl mt-5 text-lg tracking-tight text-gray-900") Pretium ac auctor quis urna orci feugiat. Vulputate tellus velit tellus orci auctor vel nulla facilisi ut. Dummy conten amazing Ante nunc risus viverra vivamus.
+                                div
+                                    span(x-show="accordion === true")
+                                        svg(width="20", height="20", viewbox="0 0 20 20", fill="none", xmlns="http://www.w3.org/2000/svg")
+                                            path(d="M15.8333 9.16663H4.16668C3.94566 9.16663 3.7337 9.25442 3.57742 9.4107C3.42114 9.56698 3.33334 9.77895 3.33334 9.99996C3.33334 10.221 3.42114 10.4329 3.57742 10.5892C3.7337 10.7455 3.94566 10.8333 4.16668 10.8333H15.8333C16.0544 10.8333 16.2663 10.7455 16.4226 10.5892C16.5789 10.4329 16.6667 10.221 16.6667 9.99996C16.6667 9.77895 16.5789 9.56698 16.4226 9.4107C16.2663 9.25442 16.0544 9.16663 15.8333 9.16663Z", fill="#B680ED")
+                                    |                   
+                                    span(x-show="accordion === false")
+                                        svg(width="20", height="20", viewbox="0 0 20 20", fill="none", xmlns="http://www.w3.org/2000/svg")
+                                            path(d="M15.8333 9.16665H10.8333V4.16665C10.8333 3.94563 10.7455 3.73367 10.5893 3.57739C10.433 3.42111 10.221 3.33331 10 3.33331C9.779 3.33331 9.56703 3.42111 9.41075 3.57739C9.25447 3.73367 9.16668 3.94563 9.16668 4.16665V9.16665H4.16668C3.94566 9.16665 3.7337 9.25444 3.57742 9.41072C3.42114 9.567 3.33334 9.77897 3.33334 9.99998C3.33334 10.221 3.42114 10.433 3.57742 10.5892C3.7337 10.7455 3.94566 10.8333 4.16668 10.8333H9.16668V15.8333C9.16668 16.0543 9.25447 16.2663 9.41075 16.4226C9.56703 16.5788 9.779 16.6666 10 16.6666C10.221 16.6666 10.433 16.5788 10.5893 16.4226C10.7455 16.2663 10.8333 16.0543 10.8333 15.8333V10.8333H15.8333C16.0544 10.8333 16.2663 10.7455 16.4226 10.5892C16.5789 10.433 16.6667 10.221 16.6667 9.99998C16.6667 9.77897 16.5789 9.567 16.4226 9.41072C16.2663 9.25444 16.0544 9.16665 15.8333 9.16665Z", fill="#A4A5AD")
+                        button(x-data="{ accordion: false }", x-on:click="accordion = !accordion", class="group block w-full p-8 mb-6 text-left bg-white rounded-3xl")
+                            div(class="flex items-start justify-between")
+                                div(class="pr-4")
+                                    h4(class="text-xl text-black group-hover:text-violet-500 tracking-tight font-medium") Do you have any terms & conditions?
+                                    div(x-ref="container", :style="accordion ? 'max-height: ' + $refs.container.scrollHeight + 'px' : ''", class="overflow-hidden max-h-0 duration-500")
+                                        p(class="max-w-xl mt-5 text-lg tracking-tight text-gray-900") Pretium ac auctor quis urna orci feugiat. Vulputate tellus velit tellus orci auctor vel nulla facilisi ut. Dummy conten amazing Ante nunc risus viverra vivamus.
+                                div
+                                    span(x-show="accordion === true")
+                                        svg(width="20", height="20", viewbox="0 0 20 20", fill="none", xmlns="http://www.w3.org/2000/svg")
+                                            path(d="M15.8333 9.16663H4.16668C3.94566 9.16663 3.7337 9.25442 3.57742 9.4107C3.42114 9.56698 3.33334 9.77895 3.33334 9.99996C3.33334 10.221 3.42114 10.4329 3.57742 10.5892C3.7337 10.7455 3.94566 10.8333 4.16668 10.8333H15.8333C16.0544 10.8333 16.2663 10.7455 16.4226 10.5892C16.5789 10.4329 16.6667 10.221 16.6667 9.99996C16.6667 9.77895 16.5789 9.56698 16.4226 9.4107C16.2663 9.25442 16.0544 9.16663 15.8333 9.16663Z", fill="#B680ED")
+                                    |                   
+                                    span(x-show="accordion === false")
+                                        svg(width="20", height="20", viewbox="0 0 20 20", fill="none", xmlns="http://www.w3.org/2000/svg")
+                                            path(d="M15.8333 9.16665H10.8333V4.16665C10.8333 3.94563 10.7455 3.73367 10.5893 3.57739C10.433 3.42111 10.221 3.33331 10 3.33331C9.779 3.33331 9.56703 3.42111 9.41075 3.57739C9.25447 3.73367 9.16668 3.94563 9.16668 4.16665V9.16665H4.16668C3.94566 9.16665 3.7337 9.25444 3.57742 9.41072C3.42114 9.567 3.33334 9.77897 3.33334 9.99998C3.33334 10.221 3.42114 10.433 3.57742 10.5892C3.7337 10.7455 3.94566 10.8333 4.16668 10.8333H9.16668V15.8333C9.16668 16.0543 9.25447 16.2663 9.41075 16.4226C9.56703 16.5788 9.779 16.6666 10 16.6666C10.221 16.6666 10.433 16.5788 10.5893 16.4226C10.7455 16.2663 10.8333 16.0543 10.8333 15.8333V10.8333H15.8333C16.0544 10.8333 16.2663 10.7455 16.4226 10.5892C16.5789 10.433 16.6667 10.221 16.6667 9.99998C16.6667 9.77897 16.5789 9.567 16.4226 9.41072C16.2663 9.25444 16.0544 9.16665 15.8333 9.16665Z", fill="#A4A5AD")
+                        button(x-data="{ accordion: false }", x-on:click="accordion = !accordion", class="group block w-full p-8 mb-6 text-left bg-white rounded-3xl")
+                            div(class="flex items-start justify-between")
+                                div(class="pr-4")
+                                    h4(class="text-xl text-black group-hover:text-violet-500 tracking-tight font-medium") How to apply Casper to our project?
+                                    div(x-ref="container", :style="accordion ? 'max-height: ' + $refs.container.scrollHeight + 'px' : ''", class="overflow-hidden max-h-0 duration-500")
+                                        p(class="max-w-xl mt-5 text-lg tracking-tight text-gray-900") Pretium ac auctor quis urna orci feugiat. Vulputate tellus velit tellus orci auctor vel nulla facilisi ut. Dummy conten amazing Ante nunc risus viverra vivamus.
+                                div
+                                    span(x-show="accordion === true")
+                                        svg(width="20", height="20", viewbox="0 0 20 20", fill="none", xmlns="http://www.w3.org/2000/svg")
+                                            path(d="M15.8333 9.16663H4.16668C3.94566 9.16663 3.7337 9.25442 3.57742 9.4107C3.42114 9.56698 3.33334 9.77895 3.33334 9.99996C3.33334 10.221 3.42114 10.4329 3.57742 10.5892C3.7337 10.7455 3.94566 10.8333 4.16668 10.8333H15.8333C16.0544 10.8333 16.2663 10.7455 16.4226 10.5892C16.5789 10.4329 16.6667 10.221 16.6667 9.99996C16.6667 9.77895 16.5789 9.56698 16.4226 9.4107C16.2663 9.25442 16.0544 9.16663 15.8333 9.16663Z", fill="#B680ED")
+                                    |                   
+                                    span(x-show="accordion === false")
+                                        svg(width="20", height="20", viewbox="0 0 20 20", fill="none", xmlns="http://www.w3.org/2000/svg")
+                                            path(d="M15.8333 9.16665H10.8333V4.16665C10.8333 3.94563 10.7455 3.73367 10.5893 3.57739C10.433 3.42111 10.221 3.33331 10 3.33331C9.779 3.33331 9.56703 3.42111 9.41075 3.57739C9.25447 3.73367 9.16668 3.94563 9.16668 4.16665V9.16665H4.16668C3.94566 9.16665 3.7337 9.25444 3.57742 9.41072C3.42114 9.567 3.33334 9.77897 3.33334 9.99998C3.33334 10.221 3.42114 10.433 3.57742 10.5892C3.7337 10.7455 3.94566 10.8333 4.16668 10.8333H9.16668V15.8333C9.16668 16.0543 9.25447 16.2663 9.41075 16.4226C9.56703 16.5788 9.779 16.6666 10 16.6666C10.221 16.6666 10.433 16.5788 10.5893 16.4226C10.7455 16.2663 10.8333 16.0543 10.8333 15.8333V10.8333H15.8333C16.0544 10.8333 16.2663 10.7455 16.4226 10.5892C16.5789 10.433 16.6667 10.221 16.6667 9.99998C16.6667 9.77897 16.5789 9.567 16.4226 9.41072C16.2663 9.25444 16.0544 9.16665 15.8333 9.16665Z", fill="#A4A5AD")
+                        button(x-data="{ accordion: false }", x-on:click="accordion = !accordion", class="group block w-full p-8 mb-6 text-left bg-white rounded-3xl")
+                            div(class="flex items-start justify-between")
+                                div(class="pr-4")
+                                    h4(class="text-xl text-black group-hover:text-violet-500 tracking-tight font-medium") How was the Terms & Condition?
+                                    div(x-ref="container", :style="accordion ? 'max-height: ' + $refs.container.scrollHeight + 'px' : ''", class="overflow-hidden max-h-0 duration-500")
+                                        p(class="max-w-xl mt-5 text-lg tracking-tight text-gray-900") Pretium ac auctor quis urna orci feugiat. Vulputate tellus velit tellus orci auctor vel nulla facilisi ut. Dummy conten amazing Ante nunc risus viverra vivamus.
+                                div
+                                    span(x-show="accordion === true")
+                                        svg(width="20", height="20", viewbox="0 0 20 20", fill="none", xmlns="http://www.w3.org/2000/svg")
+                                            path(d="M15.8333 9.16663H4.16668C3.94566 9.16663 3.7337 9.25442 3.57742 9.4107C3.42114 9.56698 3.33334 9.77895 3.33334 9.99996C3.33334 10.221 3.42114 10.4329 3.57742 10.5892C3.7337 10.7455 3.94566 10.8333 4.16668 10.8333H15.8333C16.0544 10.8333 16.2663 10.7455 16.4226 10.5892C16.5789 10.4329 16.6667 10.221 16.6667 9.99996C16.6667 9.77895 16.5789 9.56698 16.4226 9.4107C16.2663 9.25442 16.0544 9.16663 15.8333 9.16663Z", fill="#B680ED")
+                                    |                   
+                                    span(x-show="accordion === false")
+                                        svg(width="20", height="20", viewbox="0 0 20 20", fill="none", xmlns="http://www.w3.org/2000/svg")
+                                            path(d="M15.8333 9.16665H10.8333V4.16665C10.8333 3.94563 10.7455 3.73367 10.5893 3.57739C10.433 3.42111 10.221 3.33331 10 3.33331C9.779 3.33331 9.56703 3.42111 9.41075 3.57739C9.25447 3.73367 9.16668 3.94563 9.16668 4.16665V9.16665H4.16668C3.94566 9.16665 3.7337 9.25444 3.57742 9.41072C3.42114 9.567 3.33334 9.77897 3.33334 9.99998C3.33334 10.221 3.42114 10.433 3.57742 10.5892C3.7337 10.7455 3.94566 10.8333 4.16668 10.8333H9.16668V15.8333C9.16668 16.0543 9.25447 16.2663 9.41075 16.4226C9.56703 16.5788 9.779 16.6666 10 16.6666C10.221 16.6666 10.433 16.5788 10.5893 16.4226C10.7455 16.2663 10.8333 16.0543 10.8333 15.8333V10.8333H15.8333C16.0544 10.8333 16.2663 10.7455 16.4226 10.5892C16.5789 10.433 16.6667 10.221 16.6667 9.99998C16.6667 9.77897 16.5789 9.567 16.4226 9.41072C16.2663 9.25444 16.0544 9.16665 15.8333 9.16665Z", fill="#A4A5AD")
+                        button(x-data="{ accordion: false }", x-on:click="accordion = !accordion", class="group block w-full p-8 mb-6 text-left bg-white rounded-3xl")
+                            div(class="flex items-start justify-between")
+                                div(class="pr-4")
+                                    h4(class="text-xl text-black group-hover:text-violet-500 tracking-tight font-medium") How much we can buy this product?
+                                    div(x-ref="container", :style="accordion ? 'max-height: ' + $refs.container.scrollHeight + 'px' : ''", class="overflow-hidden max-h-0 duration-500")
+                                        p(class="max-w-xl mt-5 text-lg tracking-tight text-gray-900") Pretium ac auctor quis urna orci feugiat. Vulputate tellus velit tellus orci auctor vel nulla facilisi ut. Dummy conten amazing Ante nunc risus viverra vivamus.
+                                div
+                                    span(x-show="accordion === true")
+                                        svg(width="20", height="20", viewbox="0 0 20 20", fill="none", xmlns="http://www.w3.org/2000/svg")
+                                            path(d="M15.8333 9.16663H4.16668C3.94566 9.16663 3.7337 9.25442 3.57742 9.4107C3.42114 9.56698 3.33334 9.77895 3.33334 9.99996C3.33334 10.221 3.42114 10.4329 3.57742 10.5892C3.7337 10.7455 3.94566 10.8333 4.16668 10.8333H15.8333C16.0544 10.8333 16.2663 10.7455 16.4226 10.5892C16.5789 10.4329 16.6667 10.221 16.6667 9.99996C16.6667 9.77895 16.5789 9.56698 16.4226 9.4107C16.2663 9.25442 16.0544 9.16663 15.8333 9.16663Z", fill="#B680ED")
+                                    |                   
+                                    span(x-show="accordion === false")
+                                        svg(width="20", height="20", viewbox="0 0 20 20", fill="none", xmlns="http://www.w3.org/2000/svg")
+                                            path(d="M15.8333 9.16665H10.8333V4.16665C10.8333 3.94563 10.7455 3.73367 10.5893 3.57739C10.433 3.42111 10.221 3.33331 10 3.33331C9.779 3.33331 9.56703 3.42111 9.41075 3.57739C9.25447 3.73367 9.16668 3.94563 9.16668 4.16665V9.16665H4.16668C3.94566 9.16665 3.7337 9.25444 3.57742 9.41072C3.42114 9.567 3.33334 9.77897 3.33334 9.99998C3.33334 10.221 3.42114 10.433 3.57742 10.5892C3.7337 10.7455 3.94566 10.8333 4.16668 10.8333H9.16668V15.8333C9.16668 16.0543 9.25447 16.2663 9.41075 16.4226C9.56703 16.5788 9.779 16.6666 10 16.6666C10.221 16.6666 10.433 16.5788 10.5893 16.4226C10.7455 16.2663 10.8333 16.0543 10.8333 15.8333V10.8333H15.8333C16.0544 10.8333 16.2663 10.7455 16.4226 10.5892C16.5789 10.433 16.6667 10.221 16.6667 9.99998C16.6667 9.77897 16.5789 9.567 16.4226 9.41072C16.2663 9.25444 16.0544 9.16665 15.8333 9.16665Z", fill="#A4A5AD")
+                        button(x-data="{ accordion: false }", x-on:click="accordion = !accordion", class="group block w-full p-8 text-left bg-white rounded-3xl")
+                            div(class="flex items-start justify-between")
+                                div(class="pr-4")
+                                    h4(class="text-xl text-black group-hover:text-violet-500 tracking-tight font-medium") How was the license?
+                                    div(x-ref="container", :style="accordion ? 'max-height: ' + $refs.container.scrollHeight + 'px' : ''", class="overflow-hidden max-h-0 duration-500")
+                                        p(class="max-w-xl mt-5 text-lg tracking-tight text-gray-900") Pretium ac auctor quis urna orci feugiat. Vulputate tellus velit tellus orci auctor vel nulla facilisi ut. Dummy conten amazing Ante nunc risus viverra vivamus.
+                                div
+                                    span(x-show="accordion === true")
+                                        svg(width="20", height="20", viewbox="0 0 20 20", fill="none", xmlns="http://www.w3.org/2000/svg")
+                                            path(d="M15.8333 9.16663H4.16668C3.94566 9.16663 3.7337 9.25442 3.57742 9.4107C3.42114 9.56698 3.33334 9.77895 3.33334 9.99996C3.33334 10.221 3.42114 10.4329 3.57742 10.5892C3.7337 10.7455 3.94566 10.8333 4.16668 10.8333H15.8333C16.0544 10.8333 16.2663 10.7455 16.4226 10.5892C16.5789 10.4329 16.6667 10.221 16.6667 9.99996C16.6667 9.77895 16.5789 9.56698 16.4226 9.4107C16.2663 9.25442 16.0544 9.16663 15.8333 9.16663Z", fill="#B680ED")
+                                    |                   
+                                    span(x-show="accordion === false")
+                                        svg(width="20", height="20", viewbox="0 0 20 20", fill="none", xmlns="http://www.w3.org/2000/svg")
+                                            path(d="M15.8333 9.16665H10.8333V4.16665C10.8333 3.94563 10.7455 3.73367 10.5893 3.57739C10.433 3.42111 10.221 3.33331 10 3.33331C9.779 3.33331 9.56703 3.42111 9.41075 3.57739C9.25447 3.73367 9.16668 3.94563 9.16668 4.16665V9.16665H4.16668C3.94566 9.16665 3.7337 9.25444 3.57742 9.41072C3.42114 9.567 3.33334 9.77897 3.33334 9.99998C3.33334 10.221 3.42114 10.433 3.57742 10.5892C3.7337 10.7455 3.94566 10.8333 4.16668 10.8333H9.16668V15.8333C9.16668 16.0543 9.25447 16.2663 9.41075 16.4226C9.56703 16.5788 9.779 16.6666 10 16.6666C10.221 16.6666 10.433 16.5788 10.5893 16.4226C10.7455 16.2663 10.8333 16.0543 10.8333 15.8333V10.8333H15.8333C16.0544 10.8333 16.2663 10.7455 16.4226 10.5892C16.5789 10.433 16.6667 10.221 16.6667 9.99998C16.6667 9.77897 16.5789 9.567 16.4226 9.41072C16.2663 9.25444 16.0544 9.16665 15.8333 9.16665Z", fill="#A4A5AD")
+            section(class="relative py-12 sm:pt-24 bg-body overflow-hidden")
+                img(class="hidden sm:block absolute top-0 left-0 w-32 lg:w-auto mt-24 lg:mt-16 xl:mt-10 ml-12", src="casper-assets/footer/gun-bubble.png", alt="")
+                div(class="relative container mx-auto px-4")
+                    div(class="absolute top-0 right-0 -mt-96 -mr-52 w-186 h-186 bg-gradient-to-t from-violet-700 via-darkBlue-900 to-transparent rounded-full filter blur-4xl")
+                    div(class="relative")
+                        div(class="text-center mb-20")
+                            a(class="inline-block mb-20", href="#")
+                                img(class="block", src="casper-assets/footer/logo-c-only.svg", alt="")
+                            ul(class="md:flex justify-center -mx-4 xl:-mx-8 -mb-4")
+                                li(class="px-4 xl:px-8 mb-4")
+                                    a(class="inline-block text-lg tracking-tight text-white hover:text-violet-600", href="#") Product
+                                li(class="px-4 xl:px-8 mb-4")
+                                    a(class="inline-block text-lg tracking-tight text-white hover:text-violet-600", href="#") Features
+                                li(class="px-4 xl:px-8 mb-4")
+                                    a(class="inline-block text-lg tracking-tight text-white hover:text-violet-600", href="#") Pricing
+                                li(class="px-4 xl:px-8 mb-4")
+                                    a(class="inline-block text-lg tracking-tight text-white hover:text-violet-600", href="#") Resources
+                                li(class="px-4 xl:px-8 mb-4")
+                                    a(class="inline-block text-lg tracking-tight text-white hover:text-violet-600", href="#") Careers
+                                li(class="px-4 xl:px-8 mb-4")
+                                    a(class="inline-block text-lg tracking-tight text-white hover:text-violet-600", href="#") Help
+                                li(class="px-4 xl:px-8 mb-4")
+                                    a(class="inline-block text-lg tracking-tight text-white hover:text-violet-600", href="#") Privacy
+                        div(class="pt-10 border-t border-gray-800")
+                            div(class="md:flex items-center justify-between")
+                                div(class="mb-6 md:mb-0")
+                                    span(class="text-gray-600 tracking-tight") © Casper. All rights reserved
+                                div
+                                    a(class="inline-block mr-10 text-white hover:underline tracking-tight", href="#") Terms & Conditions
+                                    a(class="inline-block text-white hover:underline tracking-tight", href="#") Privacy Policy
+        script(type="text/javascript", src="js/global-5712.js?v=1756163410")
