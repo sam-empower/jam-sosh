@@ -1051,6 +1051,9 @@ module.exports = {
         normal: '400',
         medium: '500',
       },
+      colors: {
+        black: '#000',
+      },
     },
   },
   content: [
