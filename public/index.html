@@ -10,13 +10,9 @@
     <link rel="stylesheet" href="css/tailwind/tailwind.min.css"/>
     <link rel="stylesheet" href="css/main.css"/>
     <link rel="stylesheet" href="css/star-animations.css"/>
-    <link rel="stylesheet" href="css/entrance-animations.css"/>
-    <link rel="stylesheet" href="css/countdown-animations.css"/>
     <link rel="icon" type="image/png" sizes="32x32" href="shuffle-for-tailwind.png"/>
     <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.13.3/dist/cdn.min.js" defer="defer"></script>
     <script src="js/star-animations.js" defer="defer"></script>
-    <script src="js/entrance-animations.js" defer="defer"></script>
-    <script src="js/countdown-animations.js" defer="defer"></script>
   </head>
   <body class="antialiased bg-body text-body font-body">
     <div>
@@ -24,9 +20,9 @@
         <nav class="relative z-10 py-7">
           <div class="container mx-auto px-4">
             <div class="relative flex items-center justify-between"><a class="inline-block" href="#">
-                <div class="text-white text-xl font-bold logo-text animate-entrance animate-drop-in">Jam Sosh</div></a>
+                <div class="text-white text-xl font-bold logo-text">Jam Sosh</div></a>
               <div class="flex items-center justify-end">
-                <div class="hidden lg:block mr-10"><a class="inline-flex py-2 px-4 mr-4 items-center justify-center text-sm font-medium uppercase text-white hover:text-violet-500 animate-entrance animate-drop-in delay-200" href="#">SIGN IN</a><a class="inline-flex h-11 py-2 px-4 items-center justify-center text-sm font-medium uppercase text-black hover:text-white bg-violet-500 hover:bg-violet-600 transition duration-200 rounded-full animate-entrance animate-drop-in delay-300" href="#">RSVP</a></div>
+                <div class="hidden lg:block mr-10"><a class="inline-flex py-2 px-4 mr-4 items-center justify-center text-sm font-medium uppercase text-white hover:text-violet-500" href="#">SIGN IN</a><a class="inline-flex h-11 py-2 px-4 items-center justify-center text-sm font-medium uppercase text-black hover:text-white bg-violet-500 hover:bg-violet-600 transition duration-200 rounded-full" href="#">RSVP</a></div>
                 <button class="text-white hover:text-violet-500" x-on:click="mobileNavOpen = !mobileNavOpen">
                   <svg id="svg_f907a38f7b97260053dc5c9deea985fc" width="32" height="32" viewbox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"></svg>
                 </button>
@@ -35,63 +31,35 @@
           </div>
         </nav><img class="absolute top-0 right-0" src="casper-assets/headers/circle-double-element-dark.svg" alt=""/>
         <div class="relative py-10 hero-position">
-          <div class="hidden sm:block absolute bottom-0 right-0 xl:mr-20 md:mb-10 star-large scroll-animate animate-entrance animate-subtle-fade delay-600"><img class="star-image" src="casper-assets/headers/blink.png" alt="Star"/></div>
-          <div class="hidden sm:block absolute top-0 left-0 md:ml-16 mt-4 star-small scroll-animate animate-entrance animate-subtle-fade delay-700"><img class="star-image" src="casper-assets/headers/blink-sm.png" alt="Star"/></div>
+          <div class="hidden sm:block absolute bottom-0 right-0 xl:mr-20 md:mb-10 star-large scroll-animate"><img class="star-image" src="casper-assets/headers/blink.png" alt="Star"/></div>
+          <div class="hidden sm:block absolute top-0 left-0 md:ml-16 mt-4 star-small scroll-animate"><img class="star-image" src="casper-assets/headers/blink-sm.png" alt="Star"/></div>
           <div class="container mx-auto px-4">
             <div class="text-center">
-              <h1 class="font-heading text-6xl md:text-8xl xl:text-9xl font-semibold text-white tracking-tight"><span class="headline animate-entrance animate-text-entrance delay-400">Jam Sosh</span></h1>
+              <h1 class="font-heading text-6xl md:text-8xl xl:text-9xl font-semibold text-white tracking-tight"><span class="headline">Jam Sosh</span></h1>
             </div>
           </div>
         </div>
         <div class="relative container mx-auto px-4 py-8 -mt-8">
           <div class="text-center">
-            <button class="inline-flex h-14 py-3 px-8 items-center justify-center text-lg font-semibold uppercase text-black hover:text-white bg-violet-500 hover:bg-violet-600 transition duration-200 rounded-full mb-8 animate-entrance animate-subtle-fade delay-500">RSVP NOW</button>
+            <button class="inline-flex h-14 py-3 px-8 items-center justify-center text-lg font-semibold uppercase text-black hover:text-white bg-violet-500 hover:bg-violet-600 transition duration-200 rounded-full mb-8">RSVP NOW</button>
           </div>
         </div>
         <div class="relative container mx-auto px-4">
           <div class="flex flex-wrap -mx-4">
-            <div class="w-full lg:w-1/3 px-4 mb-8 lg:mb-0 color-bg">
-              <div class="countdown-container countdown-first group block max-w-md mx-auto lg:max-w-none bg-radial to-indigo-900 from-blueGray-800 rounded-3xl overflow-hidden">
-                <div class="countdown-number countdown-three">3</div>
-                <div class="countdown-image-container">
-                  <a class="block w-full h-full" href="#">
-                    <div class="relative h-148 bg-opacity-0 bg-blueGray-800 group-hover:bg-opacity-100 transition duration-500">
-                      <div class="absolute top-0 left-0 w-full h-full flex items-center justify-center color-bg">
-                        <img class="h-96 transform group-hover:scale-105 transition duration-300 hero-image visible z-10" src="images/572FC79D-1AF5-4575-B1C5-C477E8DF9E4A-1-105-c-jpeg-1755875317890.webp" alt="Wedding Photo"/>
-                      </div>
-                    </div>
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div class="w-full lg:w-1/3 px-4 mb-8 lg:mb-0">
-              <div class="countdown-container countdown-second group block max-w-md mx-auto lg:max-w-none bg-radial to-orange-800 from-orange-600 rounded-3xl overflow-hidden">
-                <div class="countdown-number countdown-two">2</div>
-                <div class="countdown-image-container">
-                  <a class="block w-full h-full" href="#">
-                    <div class="relative h-148 bg-opacity-0 bg-orange-600 group-hover:bg-opacity-100 transition duration-500">
-                      <div class="absolute top-0 left-0 w-full h-full flex items-center justify-center">
-                        <img class="h-96 transform group-hover:scale-105 transition duration-300 hero-image visible z-10" src="images/736B0441-9BAB-4403-AF7E-3FEE4ACECF3E-1-105-c-jpeg-1755876170732.webp" alt="Wedding Photo"/>
-                      </div>
-                    </div>
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div class="w-full lg:w-1/3 px-4">
-              <div class="countdown-container countdown-third group block max-w-md mx-auto lg:max-w-none bg-radial to-teal-800 from-teal-600 rounded-3xl overflow-hidden">
-                <div class="countdown-number countdown-one">1</div>
-                <div class="countdown-image-container">
-                  <a class="block w-full h-full" href="#">
-                    <div class="relative h-148 bg-opacity-0 bg-teal-600 group-hover:bg-opacity-100 transition duration-500">
-                      <div class="absolute top-0 left-0 w-full h-full flex items-center justify-center">
-                        <img class="h-96 px-4 transform group-hover:scale-105 transition duration-300 hero-image visible z-10" src="images/75CB399F-473B-4E33-AA4D-6B6A8F97D850-1-105-c-jpeg-1755876323696.webp" alt="Wedding Photo"/>
-                      </div>
-                    </div>
-                  </a>
-                </div>
-              </div>
-            </div>
+            <div class="w-full lg:w-1/3 px-4 mb-8 lg:mb-0 color-bg"><a class="group block max-w-md mx-auto lg:max-w-none bg-radial to-indigo-900 from-blueGray-800 rounded-3xl overflow-hidden" href="#">
+                <div class="relative h-148 bg-opacity-0 bg-blueGray-800 group-hover:bg-opacity-100 transition duration-500">
+                  <div class="absolute top-0 left-0 w-full h-full flex items-center justify-center color-bg"><img class="h-96 transform group-hover:scale-105 transition duration-300 hero-image" src="images/572FC79D-1AF5-4575-B1C5-C477E8DF9E4A-1-105-c-jpeg-1755875317890.webp" alt=""/></div>
+                </div></a></div>
+            <div class="w-full lg:w-1/3 px-4 mb-8 lg:mb-0"><a class="group block max-w-md mx-auto lg:max-w-none bg-radial to-orange-800 from-orange-600 rounded-3xl overflow-hidden" href="#">
+                <div class="relative h-148 bg-opacity-0 bg-orange-600 group-hover:bg-opacity-100 transition duration-500">
+                  <div class="absolute top-0 left-0 w-full h-full flex items-center justify-center"><img class="h-96 transform group-hover:scale-105 transition duration-300 hero-image" src="images/736B0441-9BAB-4403-AF7E-3FEE4ACECF3E-1-105-c-jpeg-1755876170732.webp" alt=""/></div>
+                  <div class="relative flex flex-col p-10 h-full"></div>
+                </div></a></div>
+            <div class="w-full lg:w-1/3 px-4"><a class="group block max-w-md mx-auto lg:max-w-none bg-radial to-teal-800 from-teal-600 rounded-3xl overflow-hidden" href="#">
+                <div class="relative h-148 bg-opacity-0 bg-teal-600 group-hover:bg-opacity-100 transition duration-500">
+                  <div class="absolute top-0 left-0 w-full h-full flex items-center justify-center"><img class="h-96 px-4 transform group-hover:scale-105 transition duration-300 hero-image" src="images/75CB399F-473B-4E33-AA4D-6B6A8F97D850-1-105-c-jpeg-1755876323696.webp" alt=""/></div>
+                  <div class="relative flex flex-col p-10 h-full"></div>
+                </div></a></div>
           </div>
         </div>
         <div class="hidden fixed top-0 left-0 bottom-0 w-5/6 max-w-md z-50" :class="{'block': mobileNavOpen, 'hidden': !mobileNavOpen}">
